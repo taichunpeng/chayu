@@ -1,0 +1,21 @@
+{
+  "name": "茶语 - 中式茶道指南",
+  "short_name": "茶语",
+  "description": "品味千年茶文化，30+种茶叶冲泡指南，专属计时提醒",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f0e8",
+  "theme_color": "#2d4a2d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "food", "health"],
+  "lang": "zh-CN",
+  "dir": "ltr"
+}
